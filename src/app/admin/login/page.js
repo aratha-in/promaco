@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import styles from "../../../styles/Admin.module.css";
 import homeStyles from "../../../styles/Home.module.css";
 
@@ -43,7 +44,9 @@ export default function AdminLogin() {
     <div className={styles.loginPage}>
       <div className={styles.loginCard}>
         <div className={styles.loginHeader}>
-          <h2>PROMACON</h2>
+          <div className={styles.loginLogoWrap}>
+            <Image src="/promacon-logo.png" alt="PROMACON" width={989} height={243} className={styles.loginLogoImg} unoptimized />
+          </div>
           <p>CRM Administrative Login</p>
         </div>
 

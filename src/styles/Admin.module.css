@@ -25,12 +25,19 @@
   margin-bottom: 2.5rem;
 }
 
-.loginHeader h2 {
-  font-family: var(--font-serif);
-  font-weight: 400;
-  font-size: 2rem;
-  color: var(--gold);
-  margin-bottom: 0.5rem;
+.loginLogoWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+
+.loginLogoImg {
+  height: 76px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .loginHeader p {
@@ -73,14 +80,24 @@
 }
 
 .brand {
-  font-family: var(--font-serif);
-  font-size: 1.5rem;
-  color: var(--gold);
   margin-bottom: 3rem;
   display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.brandLogoWrap {
+  display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  font-weight: 600;
+}
+
+.brandLogoImg {
+  height: 48px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .brand span {

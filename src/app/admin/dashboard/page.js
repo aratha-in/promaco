@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import Image from "next/image";
 import styles from "../../../styles/Admin.module.css";
 import homeStyles from "../../../styles/Home.module.css";
 
@@ -244,7 +245,10 @@ export default function AdminDashboard() {
       {/* Sidebar Navigation */}
       <aside className={styles.sidebar}>
         <div className={styles.brand}>
-          PROMACON <span style={{ textTransform: "capitalize" }}>{username} Panel</span>
+          <div className={styles.brandLogoWrap}>
+            <Image src="/promacon-logo.png" alt="PROMACON" width={989} height={243} className={styles.brandLogoImg} unoptimized />
+          </div>
+          <span style={{ textTransform: "capitalize" }}>{username} Panel</span>
         </div>
         <ul className={styles.menu}>
           <li className={styles.menuItemActive}>

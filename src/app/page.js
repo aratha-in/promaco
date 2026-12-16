@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import styles from "../styles/Home.module.css";
 
 // Unsplash premium interior design image assets
@@ -24,8 +25,8 @@ const images = {
     { name: "Kiran Kumar", loc: "Gachibowli", role: "Corporate Manager", review: "Our office interior design perfectly reflects our corporate brand identity. Excellent space planning, modern ergonomics, and zero timeline delays.", rating: 5, img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop" },
   ],
   team: [
-    { name: "E. Phanindra", role: "Founder & Principal Architect", img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=300&auto=format&fit=crop" },
-    { name: "G. Naresh", role: "Co-Founder & Technical Director", img: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=300&auto=format&fit=crop" },
+    { name: "Naresh Gunupudi", role: "Co-Founder & Technical Director", img: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=300&auto=format&fit=crop" },
+    { name: "Phanindra Ellentala", role: "Co-Founder & Principal Architect", img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=300&auto=format&fit=crop" },
     { name: "Priya Sharma", role: "Senior Interior Designer", img: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=300&auto=format&fit=crop" },
     { name: "Rohit Verma", role: "Project Manager", img: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=300&auto=format&fit=crop" },
   ]
@@ -227,9 +228,9 @@ export default function Home() {
       {/* Top Header / Navigation */}
       <header className={`${styles.header} ${isScrolled ? `${styles.scrolled} glass` : ""}`} style={{ backgroundColor: isScrolled ? "rgba(248, 248, 246, 0.95)" : "transparent" }}>
         <div className="container" style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-          <div className={styles.logo}>
-            PROMACON <span>Luxury</span>
-          </div>
+          <a href="#home" className={styles.logo} aria-label="PROMACON Home">
+            <Image src="/promacon-logo.png" alt="PROMACON" width={989} height={243} className={styles.logoImg} unoptimized />
+          </a>
           
           {/* Mobile Hamburger Button */}
           <button 
@@ -804,7 +805,9 @@ export default function Home() {
         <div className="container">
           <div className={styles.footerGrid}>
             <div className={styles.footerInfo}>
-              <h3>PROMACON</h3>
+              <div className={styles.footerLogoWrap}>
+                <Image src="/promacon-logo.png" alt="PROMACON" width={989} height={243} className={styles.footerLogoImg} unoptimized />
+              </div>
               <p>Crafting timeless architecture and bespoke luxury interior spaces. Registered contracting company executing residential villas and retail outlets since 2012.</p>
               <div style={{ fontSize: "0.85rem", color: "var(--gold)" }}>
                 © 2026 All Rights Reserved.
