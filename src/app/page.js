@@ -510,7 +510,7 @@ export default function Home() {
 
           <div className={styles.processTimeline}>
             {[
-              { step: 1, title: "Free Consultation", desc: "Book an online or offline discussion with our design leads to conceptualize design requirements." },
+              { step: 1, title: "Free Consultation", desc: "Book an online or offline discussion with our design leads to conceptualize design requirements.", img: "/free-consultation.jpg" },
               { step: 2, title: "Site Visit & Measurement", desc: "Our execution engineer visits the site for accurate measurements, light assessments, and layout planning." },
               { step: 3, title: "Concept Layout & Budgeting", desc: "We create 2D floor plans, suggest layouts, and present a transparent, itemized preliminary quote." },
               { step: 4, title: "3D Visualizations", desc: "You receive realistic 3D designs of modular units, false ceilings, furniture allocations, and color themes." },
@@ -525,7 +525,20 @@ export default function Home() {
                   <h4>{proc.title}</h4>
                   <p>{proc.desc}</p>
                 </div>
-                <div></div>
+                {proc.img ? (
+                  <div className={styles.processMedia}>
+                    <Image
+                      src={proc.img}
+                      alt={proc.title}
+                      width={1100}
+                      height={967}
+                      className={styles.processImg}
+                      unoptimized
+                    />
+                  </div>
+                ) : (
+                  <div></div>
+                )}
               </div>
             ))}
           </div>

@@ -542,6 +542,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 4rem;
+  align-items: center;
   margin-bottom: 6rem;
 }
 
@@ -592,6 +593,19 @@
 .processContent p {
   font-size: 0.9rem;
   color: #666;
+}
+
+.processMedia {
+  background-color: var(--white);
+  border: 1px solid var(--warm-white-dark);
+  padding: 0.75rem;
+  max-width: 340px;
+}
+
+.processImg {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 /* Before & After Comparison Slider */
@@ -1650,6 +1664,11 @@
   }
   .processContent {
     margin-left: 3rem;
+  }
+
+  .processMedia {
+    margin-left: 3rem;
+    max-width: none;
   }
   .footerBottom {
     flex-direction: column;
