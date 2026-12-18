@@ -359,12 +359,15 @@ export default function Home() {
           <div className={styles.aboutGrid}>
             <div className={styles.aboutText}>
               <span className={styles.tag}>About Us</span>
-              <h3>Crafting Timeless Architecture and Bespoke Luxury Interior Spaces</h3>
+              <h3>About PROMACON</h3>
               <p>
-                PROMACON is a premier luxury design and interior contracting firm. For over a decade, we have been translating high-aesthetic design concepts into masterfully constructed realities. 
+                Promacon is a design-led interior design and construction firm, bringing together creativity, architectural expertise and execution excellence to create thoughtfully designed spaces with lasting elegance.
               </p>
               <p>
-                Our principal designers, engineers, and master craftsmen work in complete alignment to deliver turnkey infrastructure projects—from custom luxury villas and modular residences to premium corporate workspaces.
+                Our approach begins with understanding the people behind every space — their aspirations, lifestyle, preferences and vision. We translate these insights into bespoke design solutions that balance individuality, aesthetics and functionality, ensuring every space is as distinctive as the people who experience it.
+              </p>
+              <p>
+                From transforming apartments, villas, independent homes and commercial spaces through bespoke interior design to undertaking complete residential and farmhouse projects from the ground up, we offer integrated design and construction solutions. With a commitment to thoughtful planning, quality craftsmanship and attention to detail, we bring every vision to life with elegance and purpose.
               </p>
               
               <div className={styles.aboutStatsGrid}>
@@ -875,12 +878,13 @@ export default function Home() {
 
               <div className={styles.mapWrapper}>
                 <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.827222569502!2d78.40455857502444!3d17.420060983472856!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb90d4f26b528b%3A0xe54d5b278ad0350a!2sJubilee%20Hills%20Road%2036!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.5489078730634!2d78.40502599999999!3d17.433422699999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb91006889d961%3A0xab2fea077d31350f!2sPromacon%20Buildtech!5e0!3m2!1sen!2sin!4v1797606224292!5m2!1sen!2sin" 
                   width="100%" 
                   height="100%" 
                   style={{ border: 0 }} 
                   allowFullScreen="" 
                   loading="lazy"
+                  referrerPolicy="strict-origin-when-cross-origin"
                 ></iframe>
               </div>
             </div>
