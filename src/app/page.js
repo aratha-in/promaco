@@ -869,7 +869,7 @@ export default function Home() {
                 </div>
                 <div className={styles.contactDetail}>
                   <label>Direct Call</label>
-                  <p>+91 9679307000 / +91 9052343767</p>
+                  <p>+91 9676307000 / +91 9052343767</p>
                 </div>
               </div>
 
@@ -928,7 +928,7 @@ export default function Home() {
             <div className={styles.footerLinks}>
               <h4>Contact & Timing</h4>
               <p style={{ color: "#ccc", fontSize: "0.85rem" }}>
-                <strong>Inquiries:</strong> +91 9679307000 / +91 9052343767<br />
+                <strong>Inquiries:</strong> +91 9676307000 / +91 9052343767<br />
                 <strong>Mon - Sat:</strong> 9:00 AM - 7:00 PM<br />
                 Sunday: Closed
               </p>
@@ -1182,7 +1182,7 @@ export default function Home() {
 
       {/* Floating Action Buttons */}
       <a 
-        href="https://wa.me/919679307000?text=Hi%20PROMACON%2C%20I&#39;d%20like%20to%20book%20a%20luxury%20interior%20consultation." 
+        href="https://wa.me/919676307000?text=Hi%20PROMACON%2C%20I&#39;d%20like%20to%20book%20a%20luxury%20interior%20consultation." 
         target="_blank" 
         rel="noopener noreferrer" 
         className={styles.whatsappFloat}
@@ -1193,7 +1193,7 @@ export default function Home() {
         </svg>
       </a>
       
-      <a href="tel:+919679307000" className={styles.mobileCallBtn}>
+      <a href="tel:+919676307000" className={styles.mobileCallBtn}>
         📞 Call Our Architect Now
       </a>
     </>
