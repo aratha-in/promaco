@@ -4,8 +4,24 @@ export const metadata = {
   title: "PROMACON Buildtech | Premium Construction & Interior Design",
   description: "PROMACON Buildtech is a professionally managed construction and interior contracting company. We specialize in the construction, renovation, and premium interior design fit-out of apartments, villas, offices, and retail showrooms.",
   keywords: "Interior design, construction company, building contractors, office fit-out, premium retail interiors, renovation, Purple Interiors, PROMACON Interiors",
-  icons: {
-    icon: "/promacon-logo.png",
+  openGraph: {
+    title: "PROMACON Buildtech | Premium Construction & Interior Design",
+    description: "Designing Spaces That Reflect You, with Timeless Elegance. Turnkey construction, luxury interior design, and solar solutions.",
+    type: "website",
+    images: [
+      {
+        url: "/promacon-logo.png",
+        width: 989,
+        height: 243,
+        alt: "PROMACON Buildtech Logo",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "PROMACON Buildtech | Premium Construction & Interior Design",
+    description: "Designing Spaces That Reflect You, with Timeless Elegance.",
+    images: ["/promacon-logo.png"],
   },
 };
 

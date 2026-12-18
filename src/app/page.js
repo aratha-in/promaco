@@ -336,10 +336,10 @@ export default function Home() {
           <div className={styles.heroContent}>
             <span className={styles.heroSubtitle}>Bespoke Luxury Interiors & Architecture</span>
             <h2 className={styles.heroTitle}>
-              Designing Elegant Spaces <span>That Inspire Everyday Living.</span>
+              Designing Spaces That Reflect You, with Timeless Elegance.
             </h2>
             <p className={styles.heroDescription}>
-              Transform your home, office, villa, apartment, or commercial space with bespoke interior design solutions crafted for luxury and functionality.
+              Bringing Bespoke Interior Design, Architecture and Construction together to create thoughtfully designed Residences and Commercial Spaces.
             </p>
             <div className={styles.heroCTA}>
               <button onClick={() => setShowConsultModal(true)} className={styles.btnPrimary}>
