@@ -8,7 +8,15 @@
   width: 100%;
   z-index: 1000;
   padding: 0.75rem 0;
+  background-color: var(--white);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
   transition: var(--transition);
+}
+
+.scrolled {
+  background-color: var(--white);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
 }
 
 .logo {
@@ -38,14 +46,10 @@
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--white);
+  color: var(--charcoal);
   position: relative;
   padding: 0.25rem 0;
   transition: var(--transition);
-}
-
-.scrolled .navLink {
-  color: var(--charcoal);
 }
 
 .navLink::after {
@@ -55,12 +59,8 @@
   left: 0;
   width: 0;
   height: 1px;
-  background-color: var(--gold);
-  transition: var(--transition);
-}
-
-.scrolled .navLink::after {
   background-color: var(--olive);
+  transition: var(--transition);
 }
 
 .navLink:hover::after {
@@ -84,13 +84,9 @@
   display: block;
   width: 24px;
   height: 2px;
-  background-color: var(--white);
+  background-color: var(--charcoal);
   transition: all 0.3s ease;
   transform-origin: center;
-}
-
-.scrolled .hamburgerBtn span {
-  background-color: var(--charcoal);
 }
 
 .hamburgerBtnActive span {

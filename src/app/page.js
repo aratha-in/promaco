@@ -295,9 +295,8 @@ export default function Home() {
 
   return (
     <>
-      <div className="fade-in">
       {/* Top Header / Navigation */}
-      <header className={`${styles.header} ${isScrolled ? `${styles.scrolled} glass` : ""}`} style={{ backgroundColor: isScrolled ? "rgba(248, 248, 246, 0.95)" : "transparent" }}>
+      <header className={`${styles.header} ${isScrolled ? styles.scrolled : ""}`}>
         <div className="container" style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <a href="#home" className={styles.logo} aria-label="PROMACON Home">
             <Image src="/promacon-logo.png" alt="PROMACON" width={989} height={243} className={styles.logoImg} unoptimized />
@@ -326,6 +325,8 @@ export default function Home() {
           </nav>
         </div>
       </header>
+
+      <div className="fade-in">
 
       {/* Hero Section */}
       <section id="home" className={styles.hero}>
