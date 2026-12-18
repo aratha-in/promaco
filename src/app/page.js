@@ -861,7 +861,7 @@ export default function Home() {
                 <h4>Corporate Office</h4>
                 <div className={styles.contactDetail}>
                   <label>Visit Us</label>
-                  <p>PROMACON Buildtech LLP,<br />High-tech Architecture Hub,<br />Jubilee Hills, Road No. 36,<br />Hyderabad, Telangana 500033</p>
+                  <p>PROMACON Buildtech LLP,<br /># 806, 5th Floor, Road No. 36,<br />CBI Colony, Jubilee Hills, Hyderabad, Telangana 500033</p>
                 </div>
                 <div className={styles.contactDetail}>
                   <label>Email Channels</label>
@@ -869,7 +869,7 @@ export default function Home() {
                 </div>
                 <div className={styles.contactDetail}>
                   <label>Direct Call</label>
-                  <p>+91 9676307000 / +91 9052343767</p>
+                  <p>+91 9676307000 / +91 8500653767</p>
                 </div>
               </div>
 
@@ -928,7 +928,7 @@ export default function Home() {
             <div className={styles.footerLinks}>
               <h4>Contact & Timing</h4>
               <p style={{ color: "#ccc", fontSize: "0.85rem" }}>
-                <strong>Inquiries:</strong> +91 9676307000 / +91 9052343767<br />
+                <strong>Inquiries:</strong> +91 9676307000 / +91 8500653767<br />
                 <strong>Mon - Sat:</strong> 9:00 AM - 7:00 PM<br />
                 Sunday: Closed
               </p>
