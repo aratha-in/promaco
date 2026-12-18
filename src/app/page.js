@@ -359,7 +359,6 @@ export default function Home() {
           <div className={styles.aboutGrid}>
             <div className={styles.aboutText}>
               <span className={styles.tag}>About Us</span>
-              <h3>About PROMACON</h3>
               <p>
                 Promacon is a design-led interior design and construction firm, bringing together creativity, architectural expertise and execution excellence to create thoughtfully designed spaces with lasting elegance.
               </p>
