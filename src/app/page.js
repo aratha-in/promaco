@@ -25,10 +25,80 @@ const images = {
     { name: "Kiran Kumar", loc: "Gachibowli", role: "Corporate Manager", review: "Our office interior design perfectly reflects our corporate brand identity. Excellent space planning, modern ergonomics, and zero timeline delays.", rating: 5, img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=150&auto=format&fit=crop" },
   ],
   team: [
-    { name: "Naresh Gunupudi", role: "Co-Founder & Technical Director", img: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=300&auto=format&fit=crop" },
-    { name: "Phanindra Ellentala", role: "Co-Founder & Principal Architect", img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=300&auto=format&fit=crop" },
-    { name: "Priya Sharma", role: "Senior Interior Designer", img: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=300&auto=format&fit=crop" },
-    { name: "Rohit Verma", role: "Project Manager", img: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=300&auto=format&fit=crop" },
+    {
+      name: "Phanindra Ellentala",
+      role: "Founder – PROMACON Buildtech LLP",
+      highlights: ["20 Years Experience", "Ugadi Gaurav Puraskar (2026)", "National Trainer – JCI India"],
+      bio: "With 20 years of professional experience, Phanindra Ellentala is an accomplished entrepreneur and creative professional bringing together creative vision, practical thinking, and deep spatial understanding—founding Purple Interiors (2013) and conceptualising PROMACON Buildtech LLP.",
+      philosophy: "He believes in creating more than spaces and structures — he believes in building lasting value, meaningful relationships and a legacy of excellence.",
+      img: "/phanindra-ellentala.jpeg",
+      profile: {
+        about: [
+          "With 20 years of professional experience, Phanindra Ellentala is an accomplished entrepreneur and creative professional with a keen eye for design, a deep understanding of spaces and a passion for creating environments that combine aesthetics, functionality and quality. His approach brings together creative vision, practical thinking and a strong understanding of customer aspirations and bringing together people and resources to translate vision into reality.",
+          "His journey in interior design and construction began in 2013 with the founding of Purple Interiors, Hyderabad, which he built into a respected name in the industry through his commitment to creativity, quality and customer satisfaction. Building on this entrepreneurial experience, he conceptualised and founded PROMACON Buildtech LLP, a distinct venture integrating construction, interior design and home solar solutions under one platform.",
+          "His accomplishments have earned him prestigious recognitions, including the Ugadi Gaurav Puraskar (2026) conferred by the Government of Telangana (Art & Culture) and the Emerging Business Achiever Award (2021) by ISFA. His work has also been featured in Homes India Magazine among the Top Interior Designers of Hyderabad, Telangana. He has further served as a jury member at IDAC – Interior Design, Architecture & Construction Expo for two years, recognising his expertise and contribution to the industry.",
+          "Beyond entrepreneurship, Phanindra is a National Trainer with JCI India, having inspired over 3 lakh individuals through leadership, communication and transformation programmes.",
+        ],
+        recognitions: [
+          { label: "Ugadi Gaurav Puraskar (2026)", detail: "Conferred by the Government of Telangana (Art & Culture)" },
+          { label: "Emerging Business Achiever Award (2021)", detail: "Awarded by ISFA" },
+          { label: "Homes India Magazine", detail: "Featured among the Top Interior Designers of Hyderabad, Telangana" },
+          { label: "IDAC Expo Jury Member", detail: "Served on the jury at Interior Design, Architecture & Construction Expo for two years" },
+          { label: "National Trainer – JCI India", detail: "Inspired over 3 lakh individuals through leadership, communication and transformation programmes" },
+          { label: "Founder – Purple Interiors (2013)", detail: "Built into a respected interior design & construction brand in Hyderabad" },
+        ],
+        strengths: [
+          "Creative Vision & Spatial Design",
+          "Construction & Interior Integration",
+          "Home Solar Solutions",
+          "Entrepreneurial Leadership",
+          "Customer-Centric Execution",
+          "Resource & Team Alignment",
+          "Leadership & Communication Training",
+        ],
+        philosophy: "He believes in creating more than spaces and structures — he believes in building lasting value, meaningful relationships and a legacy of excellence.",
+      },
+    },
+    {
+      name: "Dr. Naresh Gunupudi",
+      role: "Co-Founder – PROMACON Buildtech LLP",
+      highlights: ["18+ Years Experience", "Academician & Entrepreneur", "Project-Specific Blue Book"],
+      bio: "A technically accomplished professional, academician and entrepreneur, Dr. Naresh Gunupudi brings over 18 years of professional experience—contributing an analytical, systematic and detail-oriented approach across residential, commercial, institutional and industrial projects.",
+      philosophy: "Excellence is built through knowledge, precision, discipline and an uncompromising commitment to quality.",
+      img: "/naresh-gunupudi.png",
+      profile: {
+        about: [
+          "A technically accomplished professional, academician and entrepreneur, Dr. Naresh Gunupudi brings over 18 years of professional experience. With a strong foundation in technical knowledge and practical expertise, he brings an analytical, systematic and detail-oriented approach to project execution.",
+          "At PROMACON Buildtech LLP, he contributes to planning, managing and executing projects across residential, commercial, institutional and industrial sectors. His approach emphasises structural integrity, functional efficiency, design precision and quality assurance, with meticulous attention to detail at every stage of execution.",
+        ],
+        learningTitle: "Continuous Learning & Project-Specific Blue Book",
+        learningDesc: "A firm believer in continuous learning and process improvement, Naresh follows a distinctive Project-Specific Blue Book methodology, documenting technical observations, execution challenges, solutions, quality benchmarks and lessons learned from every project. These insights are carried forward into subsequent projects, helping refine processes and enhance execution standards.",
+        expertise: [
+          { label: "Educational Institutions", detail: "Schools and Colleges" },
+          { label: "Healthcare", detail: "Hospitals and Healthcare Facilities" },
+          { label: "Retail & Commercial", detail: "Jewellery Showrooms, Retail Spaces and Corporate Offices" },
+          { label: "Industrial", detail: "Factories and Industrial Buildings" },
+          { label: "Residential", detail: "Independent Villas, Gated Community Villas and Apartments" },
+          { label: "Interiors", detail: "Residential, Commercial and Institutional Interiors" },
+          { label: "Renewable Energy", detail: "Solar Power Solutions" },
+        ],
+        strengths: [
+          "Construction Management",
+          "Interior Design",
+          "Project Planning & Execution",
+          "Turnkey Projects",
+          "Structural Integrity & Quality Assurance",
+          "Analytical & Systematic Execution",
+          "Millimetre-Level Attention to Detail",
+          "Continuous Learning",
+          "Project-Specific Blue Book Methodology",
+          "Team Leadership",
+          "Solar Energy Solutions",
+          "Timely Project Delivery",
+        ],
+        philosophy: "Excellence is built through knowledge, precision, discipline and an uncompromising commitment to quality.",
+      },
+    },
   ]
 };
 
@@ -79,6 +149,7 @@ export default function Home() {
   const [sliderPosition, setSliderPosition] = useState(50);
   const [activeTestimonial, setActiveTestimonial] = useState(0);
   const [activeFaq, setActiveFaq] = useState(null);
+  const [activeFounder, setActiveFounder] = useState(null);
   const [lightboxImg, setLightboxImg] = useState(null);
   const [showConsultModal, setShowConsultModal] = useState(false);
   const [showExitPopup, setShowExitPopup] = useState(false);
@@ -548,26 +619,44 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Team Showcase */}
-      <section className={`${styles.section} ${styles.sectionDark}`}>
+      {/* Founders Section */}
+      <section id="founders" className={`${styles.section} ${styles.sectionDark}`}>
         <div className="container">
           <div className={styles.sectionHeader}>
-            <span className={`${styles.tag} ${styles.tagGold}`}>Creative Minds</span>
-            <h3 className={styles.title}>Our Core Expertise Team</h3>
-            <p>Experienced professionals handling design concepts, site engineering, and project timelines.</p>
+            <span className={`${styles.tag} ${styles.tagGold}`}>Leadership</span>
+            <h3 className={styles.title}>Meet Our Founders</h3>
+            <p>Visionary co-founders uniting architectural elegance, technical precision, and turnkey project execution.</p>
             <div className={styles.titleDivider}></div>
           </div>
 
           <div className={styles.teamGrid}>
             {images.team.map((member) => (
               <div key={member.name} className={styles.teamCard}>
-                <div className={styles.teamImg} style={{ backgroundImage: `url(${member.img})` }}></div>
+                <div className={styles.teamImg} style={{ backgroundImage: `url(${member.img})`, backgroundPosition: member.imgPos || "center top" }}></div>
                 <div className={styles.teamInfo}>
                   <h4 className={styles.teamName}>{member.name}</h4>
                   <span className={styles.teamRole}>{member.role}</span>
-                  <div className={styles.teamSocials}>
-                    <a href="#" className={styles.teamSocialLink}>LinkedIn</a>
-                    <a href="#" className={styles.teamSocialLink}>Instagram</a>
+                  {member.highlights && (
+                    <div className={styles.founderBadges}>
+                      {member.highlights.map((item) => (
+                        <span key={item} className={styles.founderBadge}>{item}</span>
+                      ))}
+                    </div>
+                  )}
+                  <p className={styles.teamBio}>{member.bio}</p>
+                  {member.philosophy && (
+                    <p className={styles.founderPhilosophy}>{member.philosophy}</p>
+                  )}
+                  <div className={styles.teamActions}>
+                    {member.profile && (
+                      <button
+                        type="button"
+                        onClick={() => setActiveFounder(member)}
+                        className={styles.founderProfileBtn}
+                      >
+                        View Full Profile
+                      </button>
+                    )}
                   </div>
                 </div>
               </div>
@@ -854,6 +943,87 @@ export default function Home() {
           </div>
         </div>
       </footer>
+
+      {/* Founder Profile Modal */}
+      {activeFounder?.profile && (
+        <div className={styles.modalOverlay} onClick={() => setActiveFounder(null)}>
+          <div className={`${styles.modalContent} ${styles.founderModalContent}`} onClick={(e) => e.stopPropagation()}>
+            <button className={styles.modalCloseBtn} onClick={() => setActiveFounder(null)}>&times;</button>
+            <div className={styles.founderModalHeader}>
+              <div
+                className={styles.founderModalAvatar}
+                style={{ backgroundImage: `url(${activeFounder.img})` }}
+              ></div>
+              <div>
+                <h3>{activeFounder.name}</h3>
+                <p className={styles.founderModalRole}>{activeFounder.role}</p>
+              </div>
+            </div>
+
+            <div className={styles.founderModalBody}>
+              {activeFounder.profile.about?.length > 0 && (
+                <div className={styles.founderModalSection}>
+                  <h4>About {activeFounder.name}</h4>
+                  {activeFounder.profile.about.map((para, index) => (
+                    <p key={index}>{para}</p>
+                  ))}
+                </div>
+              )}
+
+              {activeFounder.profile.learningTitle && (
+                <div className={styles.founderModalSection}>
+                  <h4>{activeFounder.profile.learningTitle}</h4>
+                  <p>{activeFounder.profile.learningDesc}</p>
+                </div>
+              )}
+
+              {activeFounder.profile.recognitions?.length > 0 && (
+                <div className={styles.founderModalSection}>
+                  <h4>Recognitions & Leadership</h4>
+                  <ul className={styles.founderExpertiseList}>
+                    {activeFounder.profile.recognitions.map((item) => (
+                      <li key={item.label}>
+                        <strong>{item.label}:</strong> {item.detail}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {activeFounder.profile.expertise?.length > 0 && (
+                <div className={styles.founderModalSection}>
+                  <h4>Areas of Expertise</h4>
+                  <ul className={styles.founderExpertiseList}>
+                    {activeFounder.profile.expertise.map((item) => (
+                      <li key={item.label}>
+                        <strong>{item.label}:</strong> {item.detail}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {activeFounder.profile.strengths?.length > 0 && (
+                <div className={styles.founderModalSection}>
+                  <h4>Core Strengths</h4>
+                  <div className={styles.founderStrengthsGrid}>
+                    {activeFounder.profile.strengths.map((strength) => (
+                      <span key={strength} className={styles.founderStrengthChip}>{strength}</span>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {activeFounder.profile.philosophy && (
+                <div className={styles.founderPhilosophyBanner}>
+                  <span>Professional Philosophy</span>
+                  <p>{activeFounder.profile.philosophy}</p>
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Image Lightbox Modal */}
       {lightboxImg && (
