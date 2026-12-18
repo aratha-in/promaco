@@ -299,7 +299,7 @@ export default function Home() {
       <header className={`${styles.header} ${isScrolled ? styles.scrolled : ""}`}>
         <div className="container" style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <a href="#home" className={styles.logo} aria-label="PROMACON Home">
-            <Image src="/promacon-buildtech-logo.png" alt="PROMACON" width={1850} height={462} className={styles.logoImg} unoptimized />
+            <Image src="/promacon-buildtech-llp-logo.png" alt="PROMACON" width={1792} height={399} className={styles.logoImg} unoptimized />
           </a>
           
           {/* Mobile Hamburger Button */}
@@ -912,7 +912,7 @@ export default function Home() {
           <div className={styles.footerGrid}>
             <div className={styles.footerInfo}>
               <div className={styles.footerLogoWrap}>
-                <Image src="/promacon-buildtech-logo.png" alt="PROMACON" width={1850} height={462} className={styles.footerLogoImg} unoptimized />
+                <Image src="/promacon-buildtech-llp-logo.png" alt="PROMACON" width={1792} height={399} className={styles.footerLogoImg} unoptimized />
               </div>
               <p>Crafting timeless architecture and bespoke luxury interior spaces. Registered contracting company executing residential villas and retail outlets since 2012.</p>
               <div style={{ fontSize: "0.85rem", color: "var(--gold)" }}>
@@ -960,6 +960,7 @@ export default function Home() {
           </div>
         </div>
       </footer>
+      </div>
 
       {/* Founder Profile Modal */}
       {activeFounder?.profile && (
@@ -1193,8 +1194,6 @@ export default function Home() {
           </div>
         </div>
       )}
-
-      </div>
 
       {/* Floating Action Buttons */}
       <a 

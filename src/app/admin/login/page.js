@@ -45,7 +45,7 @@ export default function AdminLogin() {
       <div className={styles.loginCard}>
         <div className={styles.loginHeader}>
           <div className={styles.loginLogoWrap}>
-            <Image src="/promacon-buildtech-logo.png" alt="PROMACON" width={1850} height={462} className={styles.loginLogoImg} unoptimized />
+            <Image src="/promacon-buildtech-llp-logo.png" alt="PROMACON" width={1792} height={399} className={styles.loginLogoImg} unoptimized />
           </div>
           <p>CRM Administrative Login</p>
         </div>

@@ -28,7 +28,7 @@
 }
 
 .logoImg {
-  height: 62px;
+  height: 58px;
   width: auto;
   max-width: none;
   object-fit: contain;
@@ -1485,7 +1485,7 @@
 }
 
 .footerLogoImg {
-  height: 76px;
+  height: 70px;
   width: auto;
   max-width: 100%;
   object-fit: contain;
@@ -1546,7 +1546,7 @@
 
 @media (max-width: 768px) {
   .logoImg {
-    height: 46px;
+    height: 44px;
   }
 
   .hamburgerBtn {
