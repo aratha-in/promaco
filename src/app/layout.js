@@ -10,7 +10,7 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "/promacon-logo.png",
+        url: "/promacon-buildtech-logo.png",
         width: 1850,
         height: 462,
         alt: "PROMACON Buildtech Logo",
@@ -21,7 +21,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "PROMACON Buildtech | Premium Construction & Interior Design",
     description: "Designing Spaces That Reflect You, with Timeless Elegance.",
-    images: ["/promacon-logo.png"],
+    images: ["/promacon-buildtech-logo.png"],
   },
 };
 

@@ -246,7 +246,7 @@ export default function AdminDashboard() {
       <aside className={styles.sidebar}>
         <div className={styles.brand}>
           <div className={styles.brandLogoWrap}>
-            <Image src="/promacon-logo.png" alt="PROMACON" width={1850} height={462} className={styles.brandLogoImg} unoptimized />
+            <Image src="/promacon-buildtech-logo.png" alt="PROMACON" width={1850} height={462} className={styles.brandLogoImg} unoptimized />
           </div>
           <span style={{ textTransform: "capitalize" }}>{username} Panel</span>
         </div>

@@ -299,7 +299,7 @@ export default function Home() {
       <header className={`${styles.header} ${isScrolled ? styles.scrolled : ""}`}>
         <div className="container" style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <a href="#home" className={styles.logo} aria-label="PROMACON Home">
-            <Image src="/promacon-logo.png" alt="PROMACON" width={1850} height={462} className={styles.logoImg} unoptimized />
+            <Image src="/promacon-buildtech-logo.png" alt="PROMACON" width={1850} height={462} className={styles.logoImg} unoptimized />
           </a>
           
           {/* Mobile Hamburger Button */}
@@ -899,7 +899,7 @@ export default function Home() {
           <div className={styles.footerGrid}>
             <div className={styles.footerInfo}>
               <div className={styles.footerLogoWrap}>
-                <Image src="/promacon-logo.png" alt="PROMACON" width={1850} height={462} className={styles.footerLogoImg} unoptimized />
+                <Image src="/promacon-buildtech-logo.png" alt="PROMACON" width={1850} height={462} className={styles.footerLogoImg} unoptimized />
               </div>
               <p>Crafting timeless architecture and bespoke luxury interior spaces. Registered contracting company executing residential villas and retail outlets since 2012.</p>
               <div style={{ fontSize: "0.85rem", color: "var(--gold)" }}>
@@ -1126,7 +1126,7 @@ export default function Home() {
           <div className={styles.modalContent} onClick={(e) => e.stopPropagation()}>
             <button className={styles.modalCloseBtn} onClick={() => setShowExitPopup(false)}>&times;</button>
             <div className={styles.modalHeader}>
-              <h3>Wait! Don't Miss Out</h3>
+              <h3>Wait! Don&apos;t Miss Out</h3>
               <p>Get a free preliminary floor plan & materials design guide downloaded directly to your email.</p>
             </div>
 
