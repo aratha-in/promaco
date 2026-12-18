@@ -299,7 +299,7 @@ export default function Home() {
       <header className={`${styles.header} ${isScrolled ? styles.scrolled : ""}`}>
         <div className="container" style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <a href="#home" className={styles.logo} aria-label="PROMACON Home">
-            <Image src="/promacon-logo.png" alt="PROMACON" width={1334} height={844} className={styles.logoImg} unoptimized />
+            <Image src="/promacon-logo.png" alt="PROMACON" width={1850} height={462} className={styles.logoImg} unoptimized />
           </a>
           
           {/* Mobile Hamburger Button */}
@@ -900,7 +900,7 @@ export default function Home() {
           <div className={styles.footerGrid}>
             <div className={styles.footerInfo}>
               <div className={styles.footerLogoWrap}>
-                <Image src="/promacon-logo.png" alt="PROMACON" width={1334} height={844} className={styles.footerLogoImg} unoptimized />
+                <Image src="/promacon-logo.png" alt="PROMACON" width={1850} height={462} className={styles.footerLogoImg} unoptimized />
               </div>
               <p>Crafting timeless architecture and bespoke luxury interior spaces. Registered contracting company executing residential villas and retail outlets since 2012.</p>
               <div style={{ fontSize: "0.85rem", color: "var(--gold)" }}>
