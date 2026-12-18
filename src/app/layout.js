@@ -11,8 +11,8 @@ export const metadata = {
     images: [
       {
         url: "/promacon-logo.png",
-        width: 989,
-        height: 243,
+        width: 1334,
+        height: 844,
         alt: "PROMACON Buildtech Logo",
       },
     ],

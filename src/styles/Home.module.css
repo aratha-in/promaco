@@ -7,7 +7,7 @@
   left: 0;
   width: 100%;
   z-index: 1000;
-  padding: 0.75rem 0;
+  padding: 0.5rem 0;
   background-color: var(--white);
   border-top: 2px solid #000000;
   border-bottom: 1px solid rgba(0, 0, 0, 0.06);
@@ -28,7 +28,7 @@
 }
 
 .logoImg {
-  height: 54px;
+  height: 76px;
   width: auto;
   max-width: none;
   object-fit: contain;
@@ -1471,7 +1471,7 @@
 }
 
 .footerLogoImg {
-  height: 74px;
+  height: 112px;
   width: auto;
   max-width: 100%;
   object-fit: contain;
@@ -1532,7 +1532,7 @@
 
 @media (max-width: 768px) {
   .logoImg {
-    height: 42px;
+    height: 56px;
   }
 
   .hamburgerBtn {
