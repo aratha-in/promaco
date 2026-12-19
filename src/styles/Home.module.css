@@ -600,6 +600,11 @@
   border: 1px solid var(--warm-white-dark);
   padding: 0.75rem;
   max-width: 340px;
+  direction: ltr;
+}
+
+.processStep:nth-child(even) .processMedia {
+  margin-left: auto;
 }
 
 .processImg {
@@ -1666,7 +1671,8 @@
     margin-left: 3rem;
   }
 
-  .processMedia {
+  .processMedia,
+  .processStep:nth-child(even) .processMedia {
     margin-left: 3rem;
     max-width: none;
   }

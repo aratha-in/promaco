@@ -510,14 +510,14 @@ export default function Home() {
 
           <div className={styles.processTimeline}>
             {[
-              { step: 1, title: "Free Consultation", desc: "Book an online or offline discussion with our design leads to conceptualize design requirements.", img: "/free-consultation.jpg" },
-              { step: 2, title: "Site Visit & Measurement", desc: "Our execution engineer visits the site for accurate measurements, light assessments, and layout planning." },
-              { step: 3, title: "Concept Layout & Budgeting", desc: "We create 2D floor plans, suggest layouts, and present a transparent, itemized preliminary quote." },
-              { step: 4, title: "3D Visualizations", desc: "You receive realistic 3D designs of modular units, false ceilings, furniture allocations, and color themes." },
-              { step: 5, title: "Material Selection", desc: "Visit our curated materials gallery or select premium veneers, laminates, marbles, and fabrics with our designer." },
-              { step: 6, title: "Factory & Site Execution", desc: "Modular kitchens and wardrobes are precision-manufactured in our factory, while civil works begin at site." },
-              { step: 7, title: "Multi-Stage Quality Check", desc: "A dedicated QC inspector inspects structural joints, drawer slides, paint finishes, and wiring configurations." },
-              { step: 8, title: "Handover & Warranty", desc: "Final cleanup, styling validation, and handover of your space keys along with the warranty book." },
+              { step: 1, title: "Free Consultation", desc: "Book an online or offline discussion with our design leads to conceptualize design requirements.", img: "/free-consultation.jpg", imgWidth: 1100, imgHeight: 967 },
+              { step: 2, title: "Site Visit & Measurement", desc: "Our execution engineer visits the site for accurate measurements, light assessments, and layout planning.", img: "/site-visit-measurement.jpg", imgWidth: 1100, imgHeight: 1000 },
+              { step: 3, title: "Concept Layout & Budgeting", desc: "We create 2D floor plans, suggest layouts, and present a transparent, itemized preliminary quote.", img: "/concept-layout-budgeting.jpg", imgWidth: 1650, imgHeight: 1500 },
+              { step: 4, title: "3D Visualizations", desc: "You receive realistic 3D designs of modular units, false ceilings, furniture allocations, and color themes.", img: "/3d-visualizations.jpg", imgWidth: 1650, imgHeight: 1500 },
+              { step: 5, title: "Material Selection", desc: "Visit our curated materials gallery or select premium veneers, laminates, marbles, and fabrics with our designer.", img: "/material-selection.jpg", imgWidth: 1650, imgHeight: 1500 },
+              { step: 6, title: "Factory & Site Execution", desc: "Modular kitchens and wardrobes are precision-manufactured in our factory, while civil works begin at site.", img: "/factory-site-execution.jpg", imgWidth: 1650, imgHeight: 1500 },
+              { step: 7, title: "Multi-Stage Quality Check", desc: "A dedicated QC inspector inspects structural joints, drawer slides, paint finishes, and wiring configurations.", img: "/multi-stage-quality-check.jpg", imgWidth: 1650, imgHeight: 1500 },
+              { step: 8, title: "Handover & Warranty", desc: "Final cleanup, styling validation, and handover of your space keys along with the warranty book.", img: "/handover-warranty.jpg", imgWidth: 1650, imgHeight: 1500 },
             ].map((proc) => (
               <div key={proc.step} className={styles.processStep}>
                 <div className={styles.processNode}>{proc.step}</div>
@@ -530,8 +530,8 @@ export default function Home() {
                     <Image
                       src={proc.img}
                       alt={proc.title}
-                      width={1100}
-                      height={967}
+                      width={proc.imgWidth || 1100}
+                      height={proc.imgHeight || 967}
                       className={styles.processImg}
                       unoptimized
                     />
