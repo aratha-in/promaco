@@ -336,10 +336,11 @@ export default function Home() {
             <h2 className={styles.heroTitle}>
               We Design Spaces
             </h2>
-            <p className={styles.heroDescription}>
+            <p className={styles.heroDescription} style={{ marginBottom: "1.75rem" }}>
               Bringing Architecture, Luxury Interiors and Construction together to create exceptional residential and commercial spaces.
-              <br />
-              Promacon - One Place for Your Space
+            </p>
+            <p className={styles.heroDescription} style={{ marginTop: 0 }}>
+              PROMACON - One Place for Your Space
             </p>
             <div className={styles.heroCTA}>
               <button onClick={() => setShowConsultModal(true)} className={styles.btnPrimary}>
@@ -354,7 +355,7 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section id="about" className={styles.section}>
+      <section id="about" className={`${styles.section} ${styles.aboutSection}`}>
         <div className="container">
           <div className={styles.aboutGrid}>
             <div className={styles.aboutText}>
@@ -375,15 +376,15 @@ export default function Home() {
                   <span className={styles.statLabel}>Completed Projects</span>
                 </div>
                 <div className={styles.statItem}>
-                  <span className={styles.statNum}>15+</span>
-                  <span className={styles.statLabel}>Design Experts</span>
+                  <span className={styles.statNum}>18</span>
+                  <span className={styles.statLabel}>Experts</span>
                 </div>
                 <div className={styles.statItem}>
                   <span className={styles.statNum}>98%</span>
                   <span className={styles.statLabel}>Happy Clients</span>
                 </div>
                 <div className={styles.statItem}>
-                  <span className={styles.statNum}>10+</span>
+                  <span className={styles.statNum}>13+</span>
                   <span className={styles.statLabel}>Years Experience</span>
                 </div>
               </div>

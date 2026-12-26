@@ -277,10 +277,14 @@
 }
 
 /* About Section */
+.aboutSection {
+  padding: 4rem 0;
+}
+
 .aboutGrid {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
-  gap: 6rem;
+  gap: 3.5rem;
   align-items: center;
 }
 
@@ -292,15 +296,15 @@
 }
 
 .aboutText p {
-  margin-bottom: 1.5rem;
+  margin-bottom: 1rem;
   font-size: 1rem;
 }
 
 .aboutStatsGrid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 2.5rem;
-  margin-top: 3.5rem;
+  gap: 1.75rem;
+  margin-top: 2rem;
 }
 
 .statItem {
@@ -309,7 +313,7 @@
 }
 
 .statNum {
-  font-family: var(--font-display);
+  font-family: Arial, sans-serif;
   font-size: 2.75rem;
   color: var(--olive);
   font-weight: 600;
@@ -1641,7 +1645,7 @@
 
   .aboutGrid {
     grid-template-columns: 1fr;
-    gap: 4rem;
+    gap: 2.5rem;
   }
   .contactGrid {
     grid-template-columns: 1fr;
