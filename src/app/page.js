@@ -337,7 +337,9 @@ export default function Home() {
               We Design Spaces
             </h2>
             <p className={styles.heroDescription}>
-              We Bring Bespoke Interior Design, Architecture and Construction together to create thoughtfully designed Residences and Commercial Spaces.
+              Bringing Architecture, Luxury Interiors and Construction together to create exceptional residential and commercial spaces.
+              <br />
+              Promacon - One Place for Your Space
             </p>
             <div className={styles.heroCTA}>
               <button onClick={() => setShowConsultModal(true)} className={styles.btnPrimary}>
