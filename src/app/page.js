@@ -332,7 +332,7 @@ export default function Home() {
         <div className={styles.heroOverlay}></div>
         <div className="container" style={{ position: "relative", zIndex: 10 }}>
           <div className={styles.heroContent}>
-            <span className={styles.heroSubtitle}>Bespoke Luxury Interiors & Architecture</span>
+            <span className={styles.heroSubtitle}>Luxury Interiors, Architecture & Construction</span>
             <h2 className={styles.heroTitle}>
               We Design Spaces
             </h2>
