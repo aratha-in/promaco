@@ -315,10 +315,10 @@ export default function Home() {
 
           <nav className={`${styles.navLinks} ${showMobileMenu ? styles.navLinksActive : ""}`}>
             <a href="#home" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Home</a>
-            <a href="#about" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>About</a>
             <a href="#services" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Expertise</a>
             <a href="#portfolio" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Projects</a>
             <a href="#process" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Our Approach</a>
+            <a href="#about" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>About</a>
             <a href="#contact" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Contact</a>
           </nav>
         </div>
