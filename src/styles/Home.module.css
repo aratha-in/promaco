@@ -39,6 +39,7 @@
   display: flex;
   gap: 2.25rem;
   align-items: center;
+  margin-left: 50px;
 }
 
 .navLink {
@@ -50,6 +51,7 @@
   color: var(--charcoal);
   position: relative;
   padding: 0.25rem 0;
+  white-space: nowrap;
   transition: var(--transition);
 }
 
@@ -74,6 +76,7 @@
   justify-content: space-between;
   width: 24px;
   height: 16px;
+  flex-shrink: 0;
   background: transparent;
   border: none;
   cursor: pointer;
@@ -821,6 +824,13 @@
   background-size: cover;
   background-position: center top;
   background-color: var(--warm-white-dark);
+  filter: grayscale(100%);
+  transition: filter 0.4s ease;
+}
+
+.teamCard:hover .teamImg,
+.teamImg:hover {
+  filter: grayscale(0%);
 }
 
 .teamInfo {
@@ -951,6 +961,12 @@
   background-position: center top;
   flex-shrink: 0;
   border: 2px solid var(--gold);
+  filter: grayscale(100%);
+  transition: filter 0.4s ease;
+}
+
+.founderModalAvatar:hover {
+  filter: grayscale(0%);
 }
 
 .founderModalHeader h3 {
@@ -1553,11 +1569,7 @@
   color: var(--gold);
 }
 
-@media (max-width: 768px) {
-  .logoImg {
-    height: 44px;
-  }
-
+@media (max-width: 1100px) {
   .hamburgerBtn {
     display: flex;
   }
@@ -1568,6 +1580,7 @@
     right: 0;
     width: 285px;
     height: 100vh;
+    margin-left: 0;
     background-color: rgba(26, 26, 26, 0.98);
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
@@ -1591,6 +1604,12 @@
     color: var(--white) !important;
     font-size: 1.15rem;
     font-weight: 500;
+  }
+}
+
+@media (max-width: 768px) {
+  .logoImg {
+    height: 44px;
   }
 
   .servicesGrid {
