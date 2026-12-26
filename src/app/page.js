@@ -334,17 +334,17 @@ export default function Home() {
           <div className={styles.heroContent}>
             <span className={styles.heroSubtitle}>Bespoke Luxury Interiors & Architecture</span>
             <h2 className={styles.heroTitle}>
-              Designing Spaces That Reflect You, with Timeless Elegance.
+              We Design Spaces
             </h2>
             <p className={styles.heroDescription}>
-              Bringing Bespoke Interior Design, Architecture and Construction together to create thoughtfully designed Residences and Commercial Spaces.
+              We Bring Bespoke Interior Design, Architecture and Construction together to create thoughtfully designed Residences and Commercial Spaces.
             </p>
             <div className={styles.heroCTA}>
               <button onClick={() => setShowConsultModal(true)} className={styles.btnPrimary}>
-                Book Free Consultation
+                Reach us
               </button>
               <a href="#portfolio" className={styles.btnSecondary}>
-                See our Projects
+                Explore our Projects
               </a>
             </div>
           </div>
