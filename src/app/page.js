@@ -318,7 +318,7 @@ export default function Home() {
             <a href="#about" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>About</a>
             <a href="#services" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Expertise</a>
             <a href="#portfolio" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Projects</a>
-            <a href="#process" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Process</a>
+            <a href="#process" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Our Approach</a>
             <a href="#contact" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Contact</a>
           </nav>
         </div>
@@ -500,7 +500,7 @@ export default function Home() {
       <section id="process" className={styles.section}>
         <div className="container">
           <div className={styles.sectionHeader}>
-            <span className={styles.tag}>Our Process</span>
+            <span className={styles.tag}>Our Approach</span>
             <h3 className={styles.title}>Eight Steps to Your Dream Space</h3>
             <p>A systematic, transparent project flow from primary discussions to final keys handover.</p>
             <div className={styles.titleDivider}></div>
@@ -925,7 +925,7 @@ export default function Home() {
                 <li><a href="#about">About Us</a></li>
                 <li><a href="#services">Our Expertise</a></li>
                 <li><a href="#portfolio">Our Projects</a></li>
-                <li><a href="#process">Our Design Process</a></li>
+                <li><a href="#process">Our Approach</a></li>
                 <li><a href="#testimonials">Reviews</a></li>
                 <li><a href="#faq">FAQ</a></li>
               </ul>
