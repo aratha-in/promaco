@@ -316,11 +316,9 @@ export default function Home() {
           <nav className={`${styles.navLinks} ${showMobileMenu ? styles.navLinksActive : ""}`}>
             <a href="#home" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Home</a>
             <a href="#about" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>About</a>
-            <a href="#services" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Services</a>
-            <a href="#portfolio" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Portfolio</a>
+            <a href="#services" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Expertise</a>
+            <a href="#portfolio" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Projects</a>
             <a href="#process" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Process</a>
-            <a href="#testimonials" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Reviews</a>
-            <a href="#faq" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>FAQ</a>
             <a href="#contact" className={styles.navLink} onClick={() => setShowMobileMenu(false)}>Contact</a>
           </nav>
         </div>
@@ -346,7 +344,7 @@ export default function Home() {
                 Book Free Consultation
               </button>
               <a href="#portfolio" className={styles.btnSecondary}>
-                View Portfolio
+                See our Projects
               </a>
             </div>
           </div>
@@ -925,14 +923,16 @@ export default function Home() {
               <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About Us</a></li>
-                <li><a href="#services">Our Services</a></li>
-                <li><a href="#portfolio">Our Portfolio</a></li>
+                <li><a href="#services">Our Expertise</a></li>
+                <li><a href="#portfolio">Our Projects</a></li>
                 <li><a href="#process">Our Design Process</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#faq">FAQ</a></li>
               </ul>
             </div>
 
             <div className={styles.footerLinks}>
-              <h4>Our Portfolios</h4>
+              <h4>Our Projects</h4>
               <ul>
                 <li><a href="#portfolio" onClick={() => setActiveFilter("villa")}>Luxury Villas</a></li>
                 <li><a href="#portfolio" onClick={() => setActiveFilter("residential")}>Modern Living Rooms</a></li>
