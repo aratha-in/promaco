@@ -144,7 +144,7 @@ async function initTables() {
         ["Luxury Penthouse", "Luxury Apartment", "Banjara Hills", "3,800 sqft", 2026, "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800&auto=format&fit=crop"],
         ["Bespoke Royal Villa", "Villa", "Financial District", "7,500 sqft", 2024, "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop"],
         ["Golden Boutique Lounge", "Retail", "Begumpet", "2,200 sqft", 2025, "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?q=80&w=800&auto=format&fit=crop"],
-        ["Minimalist Dining Suite", "Hospitality", "Madhapur", "1,800 sqft", 2026, "https://images.unsplash.com/photo-1617806118233-18e1db207f62?q=80&w=800&auto=format&fit=crop"]
+        ["Minimalist Dining Suite", "Hospitality", "Madhapur", "1,800 sqft", 2026, "https://images.unsplash.com/photo-1615873968403-89e068629265?q=80&w=800&auto=format&fit=crop"]
       ];
       for (const p of projectsToSeed) {
         await conn.query('INSERT INTO projects (title, type, loc, area, year, img) VALUES (?, ?, ?, ?, ?, ?)', p);

@@ -10,14 +10,14 @@ const images = {
   hero: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1920&auto=format&fit=crop",
   about: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=800&auto=format&fit=crop",
   before: "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=800&auto=format&fit=crop", // empty/simple room
-  after: "https://images.unsplash.com/photo-1616486038856-3f62e3d3683f?q=80&w=800&auto=format&fit=crop", // beautifully designed room
+  after: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=800&auto=format&fit=crop", // beautifully designed room
   projects: [
     { id: 1, title: "Grand Living Room", type: "Residential", loc: "Jubilee Hills", area: "4,500 sqft", year: 2025, img: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=800&auto=format&fit=crop" },
     { id: 2, title: "Modern Corporate Office", type: "Office", loc: "Gachibowli", area: "12,000 sqft", year: 2025, img: "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800&auto=format&fit=crop" },
     { id: 3, title: "Luxury Penthouse", type: "Luxury Apartment", loc: "Banjara Hills", area: "3,800 sqft", year: 2026, img: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800&auto=format&fit=crop" },
     { id: 4, title: "Bespoke Royal Villa", type: "Villa", loc: "Financial District", area: "7,500 sqft", year: 2024, img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop" },
     { id: 5, title: "Golden Boutique Lounge", type: "Retail", loc: "Begumpet", area: "2,200 sqft", year: 2025, img: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?q=80&w=800&auto=format&fit=crop" },
-    { id: 6, title: "Minimalist Dining Suite", type: "Hospitality", loc: "Madhapur", area: "1,800 sqft", year: 2026, img: "https://images.unsplash.com/photo-1617806118233-18e1db207f62?q=80&w=800&auto=format&fit=crop" },
+    { id: 6, title: "Minimalist Dining Suite", type: "Hospitality", loc: "Madhapur", area: "1,800 sqft", year: 2026, img: "https://images.unsplash.com/photo-1615873968403-89e068629265?q=80&w=800&auto=format&fit=crop" },
   ],
   testimonials: [
     { name: "Phanindra Reddy", loc: "Jubilee Hills", role: "Villa Owner", review: "The turnkey execution by PROMACON was seamless. They turned our raw structure into a breathtaking, luxurious villa. Their custom furniture design is world-class.", rating: 5, img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&auto=format&fit=crop" },
@@ -397,33 +397,55 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Services Section */}
-      <section id="services" className={`${styles.section} ${styles.sectionDark}`}>
+      {/* Services / Expertise Section */}
+      <section id="services" className={`${styles.section} ${styles.expertiseSection}`}>
         <div className="container">
-          <div className={styles.sectionHeader}>
-            <span className={`${styles.tag} ${styles.tagGold}`}>Our Expertise</span>
-            <h3 className={styles.title}>Bespoke Interior & Architectural Solutions</h3>
-            <p>From design visualization to turnkey execution, we provide premium craftsmanship tailored to your space requirements.</p>
-            <div className={styles.titleDivider}></div>
+          <div className={styles.expertiseHeader}>
+            <div className={styles.expertiseHeaderText}>
+              <span className={styles.tag}>Our Expertise</span>
+              <h3 className={styles.title}>Bespoke Interior & Architectural Solutions</h3>
+              <p>From design visualization to turnkey execution, we provide premium craftsmanship tailored to your space requirements.</p>
+            </div>
+            <a href="#portfolio" className={styles.expertiseHeaderLink}>
+              Explore Projects <span aria-hidden="true">&rarr;</span>
+            </a>
           </div>
 
           <div className={styles.servicesGrid}>
             {[
-              { title: "Residential Interior Design", desc: "Crafting beautiful living rooms, dining zones, and cozy spaces customized to your aesthetic." },
-              { title: "Luxury Villa Interiors", desc: "Grand conceptual blueprints, premium custom panels, high-end marble details, and majestic lightscapes." },
-              { title: "Apartment Interiors", desc: "Maximizing space utilization, smart wardrobes, modular layouts, and elegant interior styles." },
-              { title: "Office & Corporate Interiors", desc: "Ergonomic open offices, executive boardrooms, soundproof meeting booths, and branding integration." },
-              { title: "Commercial & Retail Showrooms", desc: "Strategic luxury layouts customized for jewelry boutiques, gold showrooms, and premium retail experiences." },
-              { title: "Turnkey Interior Solutions", desc: "End-to-end contracting, civil works, lighting, false ceilings, furniture manufacturing, and final handover." },
-              { title: "Modular Kitchens & Wardrobes", desc: "Italian styling cabinets, anti-scratch soft-close drawers, hydraulic lifts, and spacious organizers." },
-              { title: "Space Planning & 3D Visualization", desc: "Detailed 2D space allocation paired with photorealistic 3D rendering and VR walkthrough models." },
-              { title: "False Ceiling & Lighting Design", desc: "Custom gypsum panels, warm cove LED channels, spotlight allocation, and smart home lighting integrations." },
-            ].map((service, idx) => (
-              <div key={service.title} className={styles.serviceCard}>
-                <div className={styles.serviceIcon}>0{idx + 1}</div>
-                <h4>{service.title}</h4>
-                <p>{service.desc}</p>
-              </div>
+              { badge: "Residential", title: "Residential Interior Design", desc: "Crafting beautiful living rooms, dining zones, and cozy spaces customized to your aesthetic.", img: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=800&auto=format&fit=crop", filter: "residential", href: "#portfolio" },
+              { badge: "Villas", title: "Luxury Villa Interiors", desc: "Grand conceptual blueprints, premium custom panels, high-end marble details, and majestic lightscapes.", img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop", filter: "villa", href: "#portfolio" },
+              { badge: "Apartments", title: "Apartment Interiors", desc: "Maximizing space utilization, smart wardrobes, modular layouts, and elegant interior styles.", img: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800&auto=format&fit=crop", filter: "apartment", href: "#portfolio" },
+              { badge: "Corporate", title: "Office & Corporate Interiors", desc: "Ergonomic open offices, executive boardrooms, soundproof meeting booths, and branding integration.", img: "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800&auto=format&fit=crop", filter: "office", href: "#portfolio" },
+              { badge: "Retail", title: "Commercial & Retail Showrooms", desc: "Strategic luxury layouts customized for jewelry boutiques, gold showrooms, and premium retail experiences.", img: "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?q=80&w=800&auto=format&fit=crop", filter: "retail", href: "#portfolio" },
+              { badge: "Turnkey", title: "Turnkey Interior Solutions", desc: "End-to-end contracting, civil works, lighting, false ceilings, furniture manufacturing, and final handover.", img: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=800&auto=format&fit=crop", filter: "all", href: "#portfolio" },
+              { badge: "Modular", title: "Modular Kitchens & Wardrobes", desc: "Italian styling cabinets, anti-scratch soft-close drawers, hydraulic lifts, and spacious organizers.", img: "https://images.unsplash.com/photo-1556911220-bff31c812dba?q=80&w=800&auto=format&fit=crop", href: "#contact" },
+              { badge: "3D Design", title: "Space Planning & 3D Visualization", desc: "Detailed 2D space allocation paired with photorealistic 3D rendering and VR walkthrough models.", img: "/3d-visualizations.jpg", href: "#process" },
+            ].map((service) => (
+              <a
+                key={service.title}
+                href={service.href}
+                onClick={service.filter ? () => setActiveFilter(service.filter) : undefined}
+                className={styles.serviceCard}
+              >
+                <div className={styles.serviceMedia}>
+                  <img
+                    src={service.img}
+                    alt={service.title}
+                    className={styles.serviceImg}
+                    loading="lazy"
+                  />
+                  <span className={styles.serviceBadge}>{service.badge}</span>
+                </div>
+                <div className={styles.serviceBody}>
+                  <h4>{service.title}</h4>
+                  <p>{service.desc}</p>
+                  <div className={styles.serviceFooter}>
+                    <span>Explore</span>
+                    <span className={styles.serviceArrow} aria-hidden="true">&rarr;</span>
+                  </div>
+                </div>
+              </a>
             ))}
           </div>
         </div>
