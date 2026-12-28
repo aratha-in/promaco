@@ -24,7 +24,6 @@ export async function POST(request) {
     const body = await request.json();
     const { client_name, email, phone, project_type, budget, description } = body;
 
-    // Simple validation
     if (!client_name || !email || !phone || !project_type || !budget) {
       return NextResponse.json(
         { error: 'Required fields: Name, Email, Phone, Project Type, and Budget.' },
@@ -32,15 +31,19 @@ export async function POST(request) {
       );
     }
 
-    const result = await query(
-      'INSERT INTO inquiries (client_name, email, phone, project_type, budget, description) VALUES (?, ?, ?, ?, ?, ?)',
+    const rows = await query(
+      `INSERT INTO inquiries (client_name, email, phone, project_type, budget, description)
+       VALUES ($1, $2, $3, $4, $5, $6)
+       RETURNING id, pg_current_xact_id()::text AS txid`,
       [client_name, email, phone, project_type, budget, description || '']
     );
 
+    const inserted = rows[0];
     return NextResponse.json({
       success: true,
       message: 'Inquiry submitted successfully!',
-      insertId: result.insertId
+      insertId: inserted.id,
+      txid: inserted.txid,
     }, { status: 201 });
   } catch (error) {
     console.error('Submit inquiry error:', error);

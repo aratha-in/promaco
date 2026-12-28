@@ -14,7 +14,7 @@ export async function POST(request) {
       );
     }
 
-    const users = await query('SELECT * FROM users WHERE username = ?', [username]);
+    const users = await query('SELECT id, username, password FROM users WHERE username = $1', [username]);
 
     if (users.length === 0) {
       return NextResponse.json(
@@ -34,13 +34,15 @@ export async function POST(request) {
     }
 
     const token = signSession(user.username);
+    const isHttps =
+      request.headers.get('x-forwarded-proto') === 'https' ||
+      request.url.startsWith('https://');
 
     const response = NextResponse.json({ success: true, message: 'Logged in successfully' });
-    
-    // Set HTTPOnly cookie for secure session storage
+
     response.cookies.set('promacon_session', token, {
       httpOnly: true,
-      secure: process.env.NODE_ENV === 'production',
+      secure: isHttps,
       sameSite: 'strict',
       maxAge: 24 * 60 * 60, // 1 day in seconds
       path: '/',

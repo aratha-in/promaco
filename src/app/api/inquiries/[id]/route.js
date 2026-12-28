@@ -2,7 +2,6 @@ import { NextResponse } from 'next/server';
 import { query } from '@/lib/db';
 import { getSessionFromRequest } from '@/lib/auth';
 
-// Helper to check authentication
 function checkAuth(request) {
   return getSessionFromRequest(request);
 }
@@ -14,58 +13,50 @@ export async function PATCH(request, { params }) {
     return NextResponse.json({ error: 'Unauthorized access' }, { status: 401 });
   }
 
-  const { id } = params;
+  const { id } = await params;
 
   try {
     const body = await request.json();
     const { status, notes, client_name, email, phone, project_type, budget, description } = body;
 
-    // Build query dynamically based on passed parameters
-    let fields = [];
-    let values = [];
+    const fields = [];
+    const values = [];
 
-    if (status !== undefined) {
-      fields.push('status = ?');
-      values.push(status);
-    }
-    if (notes !== undefined) {
-      fields.push('notes = ?');
-      values.push(notes);
-    }
-    if (client_name !== undefined) {
-      fields.push('client_name = ?');
-      values.push(client_name);
-    }
-    if (email !== undefined) {
-      fields.push('email = ?');
-      values.push(email);
-    }
-    if (phone !== undefined) {
-      fields.push('phone = ?');
-      values.push(phone);
-    }
-    if (project_type !== undefined) {
-      fields.push('project_type = ?');
-      values.push(project_type);
-    }
-    if (budget !== undefined) {
-      fields.push('budget = ?');
-      values.push(budget);
-    }
-    if (description !== undefined) {
-      fields.push('description = ?');
-      values.push(description);
-    }
+    const assign = (col, val) => {
+      if (val !== undefined) {
+        values.push(val);
+        fields.push(`${col} = $${values.length}`);
+      }
+    };
+
+    assign('status', status);
+    assign('notes', notes);
+    assign('client_name', client_name);
+    assign('email', email);
+    assign('phone', phone);
+    assign('project_type', project_type);
+    assign('budget', budget);
+    assign('description', description);
 
     if (fields.length === 0) {
       return NextResponse.json({ error: 'No fields provided for update' }, { status: 400 });
     }
 
-    values.push(id);
-    const sql = `UPDATE inquiries SET ${fields.join(', ')} WHERE id = ?`;
-    await query(sql, values);
+    fields.push('updated_at = NOW()');
+    values.push(Number(id));
 
-    return NextResponse.json({ success: true, message: 'Inquiry updated successfully' });
+    const sql = `UPDATE inquiries SET ${fields.join(', ')} WHERE id = $${values.length} RETURNING id, pg_current_xact_id()::text AS txid`;
+    const rows = await query(sql, values);
+
+    if (rows.length === 0) {
+      return NextResponse.json({ error: 'Inquiry not found' }, { status: 404 });
+    }
+
+    return NextResponse.json({
+      success: true,
+      message: 'Inquiry updated successfully',
+      txid: rows[0].txid,
+    });
   } catch (error) {
     console.error('Update inquiry error:', error);
     return NextResponse.json({ error: 'Failed to update inquiry' }, { status: 500 });
@@ -79,11 +70,21 @@ export async function DELETE(request, { params }) {
     return NextResponse.json({ error: 'Unauthorized access' }, { status: 401 });
   }
 
-  const { id } = params;
+  const { id } = await params;
 
   try {
-    await query('DELETE FROM inquiries WHERE id = ?', [id]);
-    return NextResponse.json({ success: true, message: 'Inquiry deleted successfully' });
+    const rows = await query(
+      'DELETE FROM inquiries WHERE id = $1 RETURNING id, pg_current_xact_id()::text AS txid',
+      [Number(id)]
+    );
+    if (rows.length === 0) {
+      return NextResponse.json({ error: 'Inquiry not found' }, { status: 404 });
+    }
+    return NextResponse.json({
+      success: true,
+      message: 'Inquiry deleted successfully',
+      txid: rows[0].txid,
+    });
   } catch (error) {
     console.error('Delete inquiry error:', error);
     return NextResponse.json({ error: 'Failed to delete inquiry' }, { status: 500 });
