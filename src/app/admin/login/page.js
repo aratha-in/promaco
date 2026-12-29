@@ -59,14 +59,14 @@ export default function AdminLogin() {
         <form onSubmit={handleLogin} className={styles.loginForm}>
           <div className={homeStyles.formGroup}>
             <label className={homeStyles.label} style={{ color: "#aaa" }}>
-              Username
+              Email
             </label>
             <input
-              type="text"
+              type="email"
               value={username}
               onChange={(e) => setUsername(e.target.value)}
               className={`${homeStyles.input} ${styles.loginInput}`}
-              placeholder="Enter username"
+              placeholder="Enter admin email"
               required
             />
           </div>

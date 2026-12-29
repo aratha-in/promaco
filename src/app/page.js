@@ -143,6 +143,11 @@ export default function Home() {
   const [projectsList, setProjectsList] = useState(images.projects);
   const [testimonialsList, setTestimonialsList] = useState(images.testimonials);
   const [faqsList, setFaqsList] = useState(faqs);
+  const [postsList, setPostsList] = useState([
+    { slug: "modern-minimalist-luxury-2026", tag: "Interior Trends", title: "Modern Minimalist Luxury: Less is More in 2026", img: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=400&auto=format&fit=crop" },
+    { slug: "olive-green-gold-accents-mood", tag: "Color Psychology", title: "How Deep Olive Green & Gold Accents Influence Mood", img: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=400&auto=format&fit=crop" },
+    { slug: "smart-multi-functional-wardrobes-desks", tag: "Space Saving", title: "Smart Multi-Functional Wardrobes & Hideaway Desks", img: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=400&auto=format&fit=crop" },
+  ]);
 
   // Interactive component states
   const [activeFilter, setActiveFilter] = useState("all");
@@ -193,6 +198,18 @@ export default function Home() {
         }
       } catch (err) {
         console.error("Failed to load FAQs:", err);
+      }
+
+      try {
+        const resPosts = await fetch("/api/posts");
+        if (resPosts.ok) {
+          const data = await resPosts.json();
+          if (data && Array.isArray(data) && data.length > 0) {
+            setPostsList(data);
+          }
+        }
+      } catch (err) {
+        console.error("Failed to load posts:", err);
       }
     }
     loadData();
@@ -705,7 +722,7 @@ export default function Home() {
       </section>
 
       {/* Blog Section */}
-      <section className={styles.section}>
+      <section id="blog" className={styles.section}>
         <div className="container">
           <div className={styles.sectionHeader}>
             <span className={styles.tag}>Blog & Ideas</span>
@@ -715,17 +732,13 @@ export default function Home() {
           </div>
 
           <div className={styles.blogGrid}>
-            {[
-              { tag: "Interior Trends", title: "Modern Minimalist Luxury: Less is More in 2026", img: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=400&auto=format&fit=crop" },
-              { tag: "Color Psychology", title: "How Deep Olive Green & Gold Accents Influence Mood", img: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=400&auto=format&fit=crop" },
-              { tag: "Space Saving", title: "Smart Multi-Functional Wardrobes & Hideaway Desks", img: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=400&auto=format&fit=crop" },
-            ].map((post) => (
-              <div key={post.title} className={styles.blogCard}>
+            {postsList.map((post) => (
+              <div key={post.slug || post.title} className={styles.blogCard}>
                 <div className={styles.blogCardImg} style={{ backgroundImage: `url(${post.img})` }}></div>
                 <div className={styles.blogCardContent}>
                   <span className={styles.blogCardTag}>{post.tag}</span>
                   <h4 className={styles.blogCardTitle}>{post.title}</h4>
-                  <a href="#" className={styles.blogCardLink}>Read Article &rarr;</a>
+                  <Link href={`/blog/${post.slug}`} className={styles.blogCardLink}>Read Article &rarr;</Link>
                 </div>
               </div>
             ))}
@@ -1149,6 +1162,22 @@ export default function Home() {
                   <option value="Luxury Home Interior">Luxury Home Interior</option>
                   <option value="Commercial Office Space">Commercial Office Space</option>
                   <option value="Retail / Gold Showroom">Retail / Gold Showroom</option>
+                </select>
+              </div>
+              <div className={styles.formGroup}>
+                <label className={styles.label}>Est. Budget Range</label>
+                <select
+                  name="budget"
+                  value={formData.budget}
+                  onChange={handleInputChange}
+                  className={styles.select}
+                >
+                  <option value="">Select approximate budget (optional)</option>
+                  <option value="Under ₹10 Lakhs">Under ₹10 Lakhs</option>
+                  <option value="₹10 Lakhs - ₹25 Lakhs">₹10 Lakhs - ₹25 Lakhs</option>
+                  <option value="₹25 Lakhs - ₹50 Lakhs">₹25 Lakhs - ₹50 Lakhs</option>
+                  <option value="₹50 Lakhs - ₹1 Crore">₹50 Lakhs - ₹1 Crore</option>
+                  <option value="Above ₹1 Crore">Above ₹1 Crore</option>
                 </select>
               </div>
               <button type="submit" className={`${styles.btnPrimary} ${styles.submitBtn}`} disabled={loading}>

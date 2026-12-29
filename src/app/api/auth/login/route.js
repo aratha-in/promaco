@@ -1,54 +1,40 @@
 import { NextResponse } from 'next/server';
-import { query } from '@/lib/db';
-import { signSession } from '@/lib/auth';
-import bcrypt from 'bcryptjs';
+import { createClient } from '@/lib/supabase/server';
 
 export async function POST(request) {
   try {
-    const { username, password } = await request.json();
+    const body = await request.json();
+    const email = (body.email || body.username || '').trim();
+    const password = body.password || '';
 
-    if (!username || !password) {
+    if (!email || !password) {
       return NextResponse.json(
-        { error: 'Username and password are required' },
+        { error: 'Email and password are required' },
         { status: 400 }
       );
     }
 
-    const users = await query('SELECT id, username, password FROM users WHERE username = $1', [username]);
-
-    if (users.length === 0) {
-      return NextResponse.json(
-        { error: 'Invalid credentials' },
-        { status: 401 }
-      );
-    }
-
-    const user = users[0];
-    const passwordMatch = bcrypt.compareSync(password, user.password);
-
-    if (!passwordMatch) {
-      return NextResponse.json(
-        { error: 'Invalid credentials' },
-        { status: 401 }
-      );
-    }
-
-    const token = signSession(user.username);
-    const isHttps =
-      request.headers.get('x-forwarded-proto') === 'https' ||
-      request.url.startsWith('https://');
-
-    const response = NextResponse.json({ success: true, message: 'Logged in successfully' });
-
-    response.cookies.set('promacon_session', token, {
-      httpOnly: true,
-      secure: isHttps,
-      sameSite: 'strict',
-      maxAge: 24 * 60 * 60, // 1 day in seconds
-      path: '/',
+    const supabase = await createClient();
+    const { data, error } = await supabase.auth.signInWithPassword({
+      email,
+      password,
     });
 
-    return response;
+    if (error || !data?.user) {
+      return NextResponse.json(
+        { error: error?.message || 'Invalid credentials' },
+        { status: 401 }
+      );
+    }
+
+    return NextResponse.json({
+      success: true,
+      message: 'Logged in successfully',
+      user: {
+        id: data.user.id,
+        email: data.user.email,
+      },
+    });
   } catch (error) {
     console.error('Login error:', error);
     return NextResponse.json(

@@ -1,14 +1,13 @@
 import { NextResponse } from 'next/server';
+import { createClient } from '@/lib/supabase/server';
 
 export async function POST() {
-  const response = NextResponse.json({ success: true, message: 'Logged out successfully' });
-  
-  // Clear cookie
-  response.cookies.set('promacon_session', '', {
-    httpOnly: true,
-    expires: new Date(0),
-    path: '/',
-  });
-
-  return response;
+  try {
+    const supabase = await createClient();
+    await supabase.auth.signOut();
+    return NextResponse.json({ success: true, message: 'Logged out successfully' });
+  } catch (error) {
+    console.error('Logout error:', error);
+    return NextResponse.json({ error: 'Logout failed' }, { status: 500 });
+  }
 }
